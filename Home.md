@@ -1,1 +1,1 @@
-# **Welcome to the CV Automation System!**
+# **CV Automation System**
