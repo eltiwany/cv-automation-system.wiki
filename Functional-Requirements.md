@@ -1,5 +1,3 @@
-## Functional requirements of CV Automation System
-
 1. System should allow users to register to the system
 2. System should allow registered users to login to the system
 3. System should allow users to enter their qualification information's such as educational background, work history etc.
