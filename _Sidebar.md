@@ -1,7 +1,7 @@
-### Team Profiles
-[SALEH, ALI A](https://github.com/eltiwany)
-[LUMMI, MILLE MICHAEL](https://github.com/millemichael)
-[NGAJILO, LUKEKO WINSTONE](https://github.com/lukeloNgajilo)
-[RWEBUGISA, IAN M](https://github.com/IanMizer)
-[MOYO, JONATHAN JOHN](https://github.com/jonathanmoyo)
-[SALEMA, EDWIN EDWARD](https://github.com/Ed0176)
+Team Profiles
+* [Saleh, Ali A](https://github.com/eltiwany)
++ [Lumni, Mille Michael](https://github.com/millemichael)
++ [Ngajilo, Lukeko Winstone](https://github.com/lukeloNgajilo)
++ [Rwegubiza, Ian M](https://github.com/IanMizer)
++ [Moyo, Jonathan John](https://github.com/jonathanmoyo)
++ [Salema, Edwin Edward](https://github.com/Ed0176)
