@@ -1,5 +1,5 @@
 Team Profiles
-* [Saleh, Ali A](https://github.com/eltiwany)
++ [Saleh, Ali A](https://github.com/eltiwany)
 + [Lumni, Mille Michael](https://github.com/millemichael)
 + [Ngajilo, Lukeko Winstone](https://github.com/lukeloNgajilo)
 + [Rwegubiza, Ian M](https://github.com/IanMizer)
