@@ -15,11 +15,14 @@ The following is a list of tasks and dependencies listed on a predecessors table
 |Implementation	|
 |3.1	Database creation and logical design	 |2.1	|3 |
 |3.2	Normalization	 |2.1	|2 |
+|3.3	System Implementation	 |2.4,3.1	|14 |
 |Testing|	
 |4.1	Testing system units 	|3.1,3.2,2.4	|4 |
 |4.2	Testing the system as whole	|4.1	|2 |
 |4.3	Demonstration of the implemented system	|4,2	|1 |
+|Deployment	|
+|5.1	Deployment of implemented system	|3.*, 4.1, 4.2	|1 |
 |Marketing	|		
-|5.1	advertising the project	|4.2	|2 |
-|5.2	Finding investors for the project	|4.2	|2 |
+|6.1	advertising the project	|4.2	|2 |
+|6.2	Finding investors for the project	|4.2	|2 |
 			
