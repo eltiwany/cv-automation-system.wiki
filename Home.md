@@ -14,3 +14,4 @@ Below is the table listing activities performed during project period
 | 5 | [Task and Dependencies](https://github.com/eltiwany/CS335-CV-AUTOMATION-SYSTEM/wiki/Tasks) |
 | 6 | [System Plan and Critical Path](https://github.com/eltiwany/CS335-CV-AUTOMATION-SYSTEM/wiki/Plan-And-Critical-Path) |
 | 7 | [Risk Management](https://github.com/eltiwany/CS335-CV-AUTOMATION-SYSTEM/wiki/Risks-Management) |
+| 8 | [Uml Class Diagram](https://github.com/eltiwany/CS335-CV-AUTOMATION-SYSTEM/blob/master/cpm/Class%20Diagram.jpg)
