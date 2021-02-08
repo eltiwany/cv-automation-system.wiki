@@ -17,5 +17,5 @@ A use case diagram shows a set of use cases, actors and their relationship.
 ## ENTITY RELATION DIAGRAM
 <p align="center">
   <img src="https://github.com/eltiwany/CS335-CV-AUTOMATION-SYSTEM/blob/master/initial_design_resources/cpm/erd.png"><br/>
-  Fig 1.2 Entity Relation Diagram
+  Fig 1.3 Entity Relation Diagram
 </p>
