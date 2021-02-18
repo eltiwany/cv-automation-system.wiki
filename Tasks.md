@@ -21,7 +21,7 @@ The following is a list of tasks and dependencies listed on a predecessors table
 |4.2	Testing the system as whole	|4.1	|2 |
 |4.3	Demonstration of the implemented system	|4,2	|1 |
 |Deployment	|
-|5.1	Deployment of implemented system	|3.*, 4.1, 4.2	|1 |
+|5.1	Deployment of implemented system	|3.3, 4.1, 4.2	|1 |
 |Marketing	|		
 |6.1	advertising the project	|4.2	|2 |
 |6.2	Finding investors for the project	|4.2	|2 |
